@@ -1,4 +1,12 @@
 {
+  "run_date": "2026-11-22",
+  "datasets": {
+    "hpd": {
+      "status": "success",
+      "total_current": 902929,
+      "window_days": 365,
+      "window_start": "2025-11-22",
+      "window_end": "2026-11-22",
   "run_date": "2026-11-15",
   "datasets": {
     "hpd": {
@@ -20,6 +28,7 @@
         "category_shifts": [],
         "new_zip_entrants": [],
         "total_count": {
+          "this_run": 902929,
           "this_run": 900922,
           "this_run": 897055,
           "baseline": 886413
@@ -28,6 +37,10 @@
     },
     "311": {
       "status": "success",
+      "total_current": 911212,
+      "window_days": 365,
+      "window_start": "2025-11-22",
+      "window_end": "2026-11-22",
       "total_current": 906169,
       "window_days": 365,
       "window_start": "2025-11-15",
@@ -38,6 +51,11 @@
         "new_zip_entrants": [
           {
             "zip": "10462",
+            "count": 15302
+          }
+        ],
+        "total_count": {
+          "this_run": 911212,
             "count": 14847
           }
         ],
