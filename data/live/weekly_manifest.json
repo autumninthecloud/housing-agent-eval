@@ -1,29 +1,34 @@
 {
-  "run_date": "2026-11-08",
+  "run_date": "2026-11-01",
   "datasets": {
     "hpd": {
-      "status": "failed",
-      "error": "Timed out reaching Socrata for dataset 'hpd' (offset=150000) after 600s",
-      "last_successful_run": "2026-10-25",
-      "window_days": 365
-    },
-    "311": {
       "status": "success",
-      "total_current": 904842,
+      "total_current": 897055,
       "window_days": 365,
-      "window_start": "2025-11-08",
-      "window_end": "2026-11-08",
+      "window_start": "2025-11-01",
+      "window_end": "2026-11-01",
       "signals": {
         "basis": "this run's full aggregate stats (recomputed fresh every run) compared against the dataset's permanent baseline_summary.json entry",
         "category_shifts": [],
-        "new_zip_entrants": [
-          {
-            "zip": "10462",
-            "count": 14469
-          }
-        ],
+        "new_zip_entrants": [],
         "total_count": {
-          "this_run": 904842,
+          "this_run": 897055,
+          "baseline": 886413
+        }
+      }
+    },
+    "311": {
+      "status": "success",
+      "total_current": 908102,
+      "window_days": 365,
+      "window_start": "2025-11-01",
+      "window_end": "2026-11-01",
+      "signals": {
+        "basis": "this run's full aggregate stats (recomputed fresh every run) compared against the dataset's permanent baseline_summary.json entry",
+        "category_shifts": [],
+        "new_zip_entrants": [],
+        "total_count": {
+          "this_run": 908102,
           "baseline": 893516
         }
       }
