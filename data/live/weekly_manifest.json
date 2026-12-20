@@ -1,112 +1,47 @@
 {
-  "run_date": "2026-12-06",
+  "run_date": "2026-12-20",
   "datasets": {
     "hpd": {
       "status": "success",
-      "total_current": 906049,
+      "total_current": 907315,
       "window_days": 365,
-      "window_start": "2025-12-06",
-      "window_end": "2026-12-06",
-  "run_date": "2026-11-29",
-  "datasets": {
-    "hpd": {
-      "status": "success",
-      "total_current": 902445,
-      "window_days": 365,
-      "window_start": "2025-11-29",
-      "window_end": "2026-11-29",
-  "run_date": "2026-11-22",
-  "datasets": {
-    "hpd": {
-      "status": "success",
-      "total_current": 902929,
-      "window_days": 365,
-      "window_start": "2025-11-22",
-      "window_end": "2026-11-22",
-  "run_date": "2026-11-15",
-  "datasets": {
-    "hpd": {
-      "status": "success",
-      "total_current": 900922,
-      "window_days": 365,
-      "window_start": "2025-11-15",
-      "window_end": "2026-11-15",
-  "run_date": "2026-11-01",
-  "datasets": {
-    "hpd": {
-      "status": "success",
-      "total_current": 897055,
-      "window_days": 365,
-      "window_start": "2025-11-01",
-      "window_end": "2026-11-01",
+      "window_start": "2025-12-20",
+      "window_end": "2026-12-20",
       "signals": {
         "basis": "this run's full aggregate stats (recomputed fresh every run) compared against the dataset's permanent baseline_summary.json entry",
         "category_shifts": [],
         "new_zip_entrants": [],
         "total_count": {
-          "this_run": 906049,
-          "this_run": 902445,
-          "this_run": 902929,
-          "this_run": 900922,
-          "this_run": 897055,
+          "this_run": 907315,
           "baseline": 886413
         }
       }
     },
     "311": {
       "status": "success",
-      "total_current": 911866,
+      "total_current": 910442,
       "window_days": 365,
-      "window_start": "2025-12-06",
-      "window_end": "2026-12-06",
-      "total_current": 916772,
-      "window_days": 365,
-      "window_start": "2025-11-29",
-      "window_end": "2026-11-29",
-      "total_current": 911212,
-      "window_days": 365,
-      "window_start": "2025-11-22",
-      "window_end": "2026-11-22",
-      "total_current": 906169,
-      "window_days": 365,
-      "window_start": "2025-11-15",
-      "window_end": "2026-11-15",
+      "window_start": "2025-12-20",
+      "window_end": "2026-12-20",
       "signals": {
         "basis": "this run's full aggregate stats (recomputed fresh every run) compared against the dataset's permanent baseline_summary.json entry",
-        "category_shifts": [],
+        "category_shifts": [
+          {
+            "field": "complaint_type",
+            "value": "HEAT/HOT WATER",
+            "this_run_pct": 33.11,
+            "baseline_pct": 40.04,
+            "delta_pts": -6.93
+          }
+        ],
         "new_zip_entrants": [
           {
             "zip": "10462",
-            "count": 15320
+            "count": 15324
           }
         ],
         "total_count": {
-          "this_run": 911866,
-            "count": 15509
-          }
-        ],
-        "total_count": {
-          "this_run": 916772,
-            "count": 15302
-          }
-        ],
-        "total_count": {
-          "this_run": 911212,
-            "count": 14847
-          }
-        ],
-        "total_count": {
-          "this_run": 906169,
-      "total_current": 908102,
-      "window_days": 365,
-      "window_start": "2025-11-01",
-      "window_end": "2026-11-01",
-      "signals": {
-        "basis": "this run's full aggregate stats (recomputed fresh every run) compared against the dataset's permanent baseline_summary.json entry",
-        "category_shifts": [],
-        "new_zip_entrants": [],
-        "total_count": {
-          "this_run": 908102,
+          "this_run": 910442,
           "baseline": 893516
         }
       }
